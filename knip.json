@@ -1,6 +1,7 @@
 {
   "$schema": "https://unpkg.com/knip@6/schema.json",
   "treatConfigHintsAsErrors": true,
+  "project": ["**!", "!src/__tests__/**/helpers/**!"],
   "ignoreDependencies": ["@commitlint/cli", "prettier"],
   "ignore": ["commitlint-plugin-no-external-refs.cjs"]
 }
